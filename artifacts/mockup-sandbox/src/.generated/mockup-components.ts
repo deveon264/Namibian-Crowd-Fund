@@ -7,13 +7,9 @@ export const modules: ModuleMap = {
   "./components/mockups/namfund/Donate.tsx": () => import("../components/mockups/namfund/Donate.tsx"),
   "./components/mockups/namfund/DonateMobile.tsx": () => import("../components/mockups/namfund/DonateMobile.tsx"),
   "./components/mockups/namfund/Landing.tsx": () => import("../components/mockups/namfund/Landing.tsx"),
-  "./components/mockups/namfund/LandingBold.tsx": () => import("../components/mockups/namfund/LandingBold.tsx"),
   "./components/mockups/namfund/LandingEditorial.tsx": () => import("../components/mockups/namfund/LandingEditorial.tsx"),
   "./components/mockups/namfund/LandingMobile.tsx": () => import("../components/mockups/namfund/LandingMobile.tsx"),
-  "./components/mockups/namfund/LandingQuiet.tsx": () => import("../components/mockups/namfund/LandingQuiet.tsx"),
   "./components/mockups/namfund/LandingShowcase.tsx": () => import("../components/mockups/namfund/LandingShowcase.tsx"),
   "./components/mockups/namfund/LandingWarm.tsx": () => import("../components/mockups/namfund/LandingWarm.tsx"),
-  "./components/mockups/namfund/LandingWarmGrounded.tsx": () => import("../components/mockups/namfund/LandingWarmGrounded.tsx"),
-  "./components/mockups/namfund/LandingWarmRefined.tsx": () => import("../components/mockups/namfund/LandingWarmRefined.tsx"),
   "./components/mockups/namfund/StartCampaign.tsx": () => import("../components/mockups/namfund/StartCampaign.tsx")
 };
