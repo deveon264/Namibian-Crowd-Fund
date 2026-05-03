@@ -21,7 +21,7 @@ export function Landing() {
               right: -200, 
               width: 600, 
               height: 600, 
-              background: "radial-gradient(circle, rgba(156,201,194,0.15) 0%, transparent 70%)",
+              background: "radial-gradient(circle, rgba(127,191,163,0.15) 0%, transparent 70%)",
               zIndex: -1 
             }} />
             
@@ -34,7 +34,7 @@ export function Landing() {
                 <h1 className="nf-display" style={{ fontSize: 64, lineHeight: 1.1, marginBottom: 24, color: "var(--nf-paper)" }}>
                   Raise for what matters in Namibia.
                 </h1>
-                <p style={{ fontSize: 20, color: "rgba(220,227,229,0.7)", lineHeight: 1.6, marginBottom: 40, maxWidth: 480 }}>
+                <p style={{ fontSize: 20, color: "rgba(31,41,51,0.7)", lineHeight: 1.6, marginBottom: 40, maxWidth: 480 }}>
                   From medical bills to school fees and community projects. Get funded securely with local payment options like e-Wallet, BlueWallet, and EFT.
                 </p>
                 <div className="flex items-center gap-4">
@@ -69,7 +69,7 @@ export function Landing() {
                     borderRadius: 20,
                     position: "relative",
                     zIndex: 1,
-                    border: "1px solid rgba(220,227,229,0.15)"
+                    border: "1px solid rgba(31,41,51,0.15)"
                   }} 
                 />
                 
@@ -89,7 +89,7 @@ export function Landing() {
                     </div>
                     <div>
                       <div style={{ fontSize: 14, fontWeight: 600, color: "var(--nf-paper)" }}>N$ 45,000 raised</div>
-                      <div style={{ fontSize: 12, color: "rgba(220,227,229,0.6)" }}>Tangeni's Medical Fund</div>
+                      <div style={{ fontSize: 12, color: "rgba(31,41,51,0.6)" }}>Tangeni's Medical Fund</div>
                     </div>
                   </div>
                   <div className="nf-progress-track">
@@ -102,21 +102,21 @@ export function Landing() {
         </section>
 
         {/* Trust Signals */}
-        <section style={{ borderTop: "1px solid var(--nf-line)", borderBottom: "1px solid var(--nf-line)", background: "rgba(15,42,54,0.3)" }}>
+        <section style={{ borderTop: "1px solid var(--nf-line)", borderBottom: "1px solid var(--nf-line)", background: "rgba(229,235,196,0.3)" }}>
           <div className="flex justify-between items-center" style={{ maxWidth: 1200, margin: "0 auto", padding: "40px 32px" }}>
             <div>
               <div className="nf-display" style={{ fontSize: 36, color: "var(--nf-mint)" }}>N$ 2.4M+</div>
-              <div style={{ fontSize: 14, color: "rgba(220,227,229,0.6)", marginTop: 4 }}>Raised for Namibians</div>
+              <div style={{ fontSize: 14, color: "rgba(31,41,51,0.6)", marginTop: 4 }}>Raised for Namibians</div>
             </div>
             <div style={{ width: 1, height: 40, background: "var(--nf-line)" }} />
             <div>
               <div className="nf-display" style={{ fontSize: 36, color: "var(--nf-mint)" }}>1,200+</div>
-              <div style={{ fontSize: 14, color: "rgba(220,227,229,0.6)", marginTop: 4 }}>Successful campaigns</div>
+              <div style={{ fontSize: 14, color: "rgba(31,41,51,0.6)", marginTop: 4 }}>Successful campaigns</div>
             </div>
             <div style={{ width: 1, height: 40, background: "var(--nf-line)" }} />
             <div>
               <div className="nf-display" style={{ fontSize: 36, color: "var(--nf-mint)" }}>8,500+</div>
-              <div style={{ fontSize: 14, color: "rgba(220,227,229,0.6)", marginTop: 4 }}>Generous donors</div>
+              <div style={{ fontSize: 14, color: "rgba(31,41,51,0.6)", marginTop: 4 }}>Generous donors</div>
             </div>
             <div style={{ width: 1, height: 40, background: "var(--nf-line)" }} />
             <div className="flex -space-x-3">
@@ -135,7 +135,7 @@ export function Landing() {
             <div className="flex justify-between items-end mb-12">
               <div>
                 <h2 className="nf-display" style={{ fontSize: 36, marginBottom: 12 }}>Featured Campaigns</h2>
-                <p style={{ fontSize: 16, color: "rgba(220,227,229,0.7)" }}>Support these urgent causes in our community today.</p>
+                <p style={{ fontSize: 16, color: "rgba(31,41,51,0.7)" }}>Support these urgent causes in our community today.</p>
               </div>
               <button className="nf-btn nf-btn-ghost">View all <ArrowRight size={16} /></button>
             </div>
@@ -209,33 +209,33 @@ export function Landing() {
         <section style={{ padding: "80px 32px", background: "var(--nf-deep)" }}>
           <div style={{ maxWidth: 1200, margin: "0 auto", textAlign: "center" }}>
             <h2 className="nf-display" style={{ fontSize: 36, marginBottom: 12 }}>How NamFund Works</h2>
-            <p style={{ fontSize: 16, color: "rgba(220,227,229,0.7)", marginBottom: 64 }}>Simple, transparent, and built for our local context.</p>
+            <p style={{ fontSize: 16, color: "rgba(31,41,51,0.7)", marginBottom: 64 }}>Simple, transparent, and built for our local context.</p>
 
             <div className="grid grid-cols-3 gap-12 text-left">
               <div className="nf-card" style={{ padding: 32 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(156,201,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
+                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
                   <Heart size={24} color="var(--nf-mint)" />
                 </div>
                 <h3 style={{ fontSize: 20, fontWeight: 600, marginBottom: 12 }}>1. Create your campaign</h3>
-                <p style={{ fontSize: 15, color: "rgba(220,227,229,0.7)", lineHeight: 1.6 }}>
+                <p style={{ fontSize: 15, color: "rgba(31,41,51,0.7)", lineHeight: 1.6 }}>
                   Tell your story. Add photos or videos, set your goal in Namibian Dollars, and explain what the funds are for.
                 </p>
               </div>
               <div className="nf-card" style={{ padding: 32 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(156,201,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
+                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
                   <Globe size={24} color="var(--nf-mint)" />
                 </div>
                 <h3 style={{ fontSize: 20, fontWeight: 600, marginBottom: 12 }}>2. Share with everyone</h3>
-                <p style={{ fontSize: 15, color: "rgba(220,227,229,0.7)", lineHeight: 1.6 }}>
+                <p style={{ fontSize: 15, color: "rgba(31,41,51,0.7)", lineHeight: 1.6 }}>
                   Share your link on WhatsApp, Facebook, or Twitter. The more you share, the more support you can gather.
                 </p>
               </div>
               <div className="nf-card" style={{ padding: 32 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(156,201,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
+                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
                   <Shield size={24} color="var(--nf-mint)" />
                 </div>
                 <h3 style={{ fontSize: 20, fontWeight: 600, marginBottom: 12 }}>3. Receive funds securely</h3>
-                <p style={{ fontSize: 15, color: "rgba(220,227,229,0.7)", lineHeight: 1.6 }}>
+                <p style={{ fontSize: 15, color: "rgba(31,41,51,0.7)", lineHeight: 1.6 }}>
                   Donors can pay via e-Wallet, BlueWallet, EFT, or Card. Withdraw funds directly to your local bank account.
                 </p>
               </div>
@@ -260,7 +260,7 @@ export function Landing() {
                 <div key={i} className="nf-card flex items-center gap-4 p-5 hover:bg-opacity-80 transition-colors" style={{ cursor: "pointer", background: "var(--nf-deep)" }}>
                   <div style={{ flex: 1 }}>
                     <div style={{ fontSize: 16, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 4 }}>{cat.name}</div>
-                    <div style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>{cat.desc}</div>
+                    <div style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>{cat.desc}</div>
                   </div>
                   <ArrowRight size={16} color="var(--nf-mint)" style={{ opacity: 0.5 }} />
                 </div>
@@ -286,7 +286,7 @@ export function Landing() {
                   </div>
                   <div>
                     <div style={{ fontWeight: 600 }}>Hilma Nangolo</div>
-                    <div style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>Campaign Organiser, Rundu</div>
+                    <div style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>Campaign Organiser, Rundu</div>
                   </div>
                 </div>
               </div>
@@ -301,7 +301,7 @@ export function Landing() {
                   </div>
                   <div>
                     <div style={{ fontWeight: 600 }}>Selma Iileka</div>
-                    <div style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>Donor, Walvis Bay</div>
+                    <div style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>Donor, Walvis Bay</div>
                   </div>
                 </div>
               </div>
@@ -313,7 +313,7 @@ export function Landing() {
         <section style={{ padding: "100px 32px", textAlign: "center" }}>
           <div className="nf-card" style={{ maxWidth: 800, margin: "0 auto", padding: "64px 40px", background: "linear-gradient(180deg, var(--nf-teal) 0%, var(--nf-deep) 100%)" }}>
             <h2 className="nf-display" style={{ fontSize: 48, marginBottom: 16 }}>Ready to make a difference?</h2>
-            <p style={{ fontSize: 18, color: "rgba(220,227,229,0.8)", marginBottom: 40, maxWidth: 500, margin: "0 auto 40px" }}>
+            <p style={{ fontSize: 18, color: "rgba(31,41,51,0.8)", marginBottom: 40, maxWidth: 500, margin: "0 auto 40px" }}>
               Whether you need help or want to help others, NamFund is here for you. Start your journey today.
             </p>
             <div className="flex items-center justify-center gap-4">

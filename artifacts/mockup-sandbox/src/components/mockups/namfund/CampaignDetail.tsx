@@ -28,7 +28,7 @@ export function CampaignDetail() {
               <div className="nf-chip">
                 Medical
               </div>
-              <div className="flex items-center gap-1.5" style={{ fontSize: 13, color: "rgba(220,227,229,0.7)" }}>
+              <div className="flex items-center gap-1.5" style={{ fontSize: 13, color: "rgba(31,41,51,0.7)" }}>
                 <MapPin size={14} />
                 <span>Oshakati, Namibia</span>
               </div>
@@ -45,7 +45,7 @@ export function CampaignDetail() {
                 style={{ width: 48, height: 48, borderRadius: "50%", objectFit: "cover" }}
               />
               <div>
-                <div style={{ fontSize: 14, color: "rgba(220,227,229,0.7)" }}>Organized by</div>
+                <div style={{ fontSize: 14, color: "rgba(31,41,51,0.7)" }}>Organized by</div>
                 <div className="flex items-center gap-2">
                   <strong style={{ fontSize: 16, color: "var(--nf-paper)" }}>Hilma Nangolo</strong>
                   <CheckCircle2 size={14} style={{ color: "var(--nf-mint)" }} />
@@ -68,7 +68,7 @@ export function CampaignDetail() {
                     padding: "0 0 12px 0",
                     fontSize: 15,
                     fontWeight: activeTab === tab ? 600 : 500,
-                    color: activeTab === tab ? "var(--nf-mint)" : "rgba(220,227,229,0.6)",
+                    color: activeTab === tab ? "var(--nf-mint)" : "rgba(31,41,51,0.6)",
                     borderBottom: activeTab === tab ? "2px solid var(--nf-mint)" : "2px solid transparent",
                     marginBottom: -1,
                     cursor: "pointer",
@@ -77,14 +77,14 @@ export function CampaignDetail() {
                 >
                   {tab}
                   {tab === "updates" && <span style={{ marginLeft: 6, background: "var(--nf-mint)", color: "var(--nf-ink)", padding: "2px 6px", borderRadius: 999, fontSize: 11 }}>2</span>}
-                  {tab === "donors" && <span style={{ marginLeft: 6, background: "rgba(220,227,229,0.1)", color: "var(--nf-paper)", padding: "2px 6px", borderRadius: 999, fontSize: 11 }}>184</span>}
+                  {tab === "donors" && <span style={{ marginLeft: 6, background: "rgba(31,41,51,0.1)", color: "var(--nf-paper)", padding: "2px 6px", borderRadius: 999, fontSize: 11 }}>184</span>}
                 </button>
               ))}
             </div>
 
             {/* Tab Content */}
             {activeTab === "story" && (
-              <div style={{ fontSize: 16, lineHeight: 1.7, color: "rgba(220,227,229,0.85)" }}>
+              <div style={{ fontSize: 16, lineHeight: 1.7, color: "rgba(31,41,51,0.85)" }}>
                 <p className="mb-6">
                   Our vibrant 8-year-old daughter, Selma, was recently diagnosed with Acute Lymphoblastic Leukemia (ALL). What started as persistent fatigue and unexplained bruising turned our world upside down when we received the news at Oshakati State Hospital last month.
                 </p>
@@ -126,22 +126,22 @@ export function CampaignDetail() {
             {activeTab === "updates" && (
               <div className="flex flex-col gap-8">
                 <div className="nf-card" style={{ padding: 24 }}>
-                  <div className="flex items-center gap-2 mb-4" style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>
+                  <div className="flex items-center gap-2 mb-4" style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>
                     <Clock size={14} />
                     <span>2 days ago</span>
                   </div>
                   <h3 className="nf-display" style={{ fontSize: 20, marginBottom: 12 }}>First round of chemo completed!</h3>
-                  <p style={{ color: "rgba(220,227,229,0.85)", lineHeight: 1.6 }}>
+                  <p style={{ color: "rgba(31,41,51,0.85)", lineHeight: 1.6 }}>
                     Selma was incredibly brave during her first week of intensive treatment in Windhoek. She experienced some nausea, but her smile returned when we read all the wonderful messages of support from this campaign. Thank you all for carrying us through this difficult week.
                   </p>
                 </div>
                 <div className="nf-card" style={{ padding: 24 }}>
-                  <div className="flex items-center gap-2 mb-4" style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>
+                  <div className="flex items-center gap-2 mb-4" style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>
                     <Clock size={14} />
                     <span>12 days ago</span>
                   </div>
                   <h3 className="nf-display" style={{ fontSize: 20, marginBottom: 12 }}>Campaign Launched</h3>
-                  <p style={{ color: "rgba(220,227,229,0.85)", lineHeight: 1.6 }}>
+                  <p style={{ color: "rgba(31,41,51,0.85)", lineHeight: 1.6 }}>
                     We have officially launched Selma's fund. We are deeply grateful to the community members in Oshakati who encouraged us to reach out for help.
                   </p>
                 </div>
@@ -159,7 +159,7 @@ export function CampaignDetail() {
                   { name: "Anonymous", amount: 100, time: "2 days ago", msg: "" },
                   { name: "Tangeni Shilongo", amount: 5000, time: "3 days ago", msg: "" },
                 ].map((donor, i) => (
-                  <div key={i} className="flex gap-4 p-4" style={{ background: "rgba(220,227,229,0.02)", borderRadius: 12 }}>
+                  <div key={i} className="flex gap-4 p-4" style={{ background: "rgba(31,41,51,0.02)", borderRadius: 12 }}>
                     <div style={{ 
                       width: 40, height: 40, borderRadius: "50%", background: "var(--nf-teal)",
                       display: "flex", alignItems: "center", justifyContent: "center", color: "var(--nf-mint)"
@@ -171,11 +171,11 @@ export function CampaignDetail() {
                         <strong style={{ fontSize: 15 }}>{donor.name}</strong>
                         <span style={{ fontSize: 14, fontWeight: 600, color: "var(--nf-mint)" }}>N$ {donor.amount.toLocaleString()}</span>
                       </div>
-                      <div style={{ fontSize: 12, color: "rgba(220,227,229,0.5)", marginBottom: donor.msg ? 8 : 0 }}>
+                      <div style={{ fontSize: 12, color: "rgba(31,41,51,0.5)", marginBottom: donor.msg ? 8 : 0 }}>
                         {donor.time}
                       </div>
                       {donor.msg && (
-                        <div style={{ fontSize: 14, color: "rgba(220,227,229,0.8)" }}>
+                        <div style={{ fontSize: 14, color: "rgba(31,41,51,0.8)" }}>
                           "{donor.msg}"
                         </div>
                       )}
@@ -208,12 +208,12 @@ export function CampaignDetail() {
                   </button>
                 </div>
 
-                <div className="mt-6" style={{ fontSize: 12, color: "rgba(220,227,229,0.6)", textAlign: "center" }}>
+                <div className="mt-6" style={{ fontSize: 12, color: "rgba(31,41,51,0.6)", textAlign: "center" }}>
                   Accepted payment methods:
                   <div className="flex items-center justify-center gap-3 mt-2 flex-wrap">
-                    <span className="nf-chip" style={{ background: "transparent", border: "1px solid var(--nf-line-strong)", color: "rgba(220,227,229,0.8)", fontSize: 10 }}>Bank EFT</span>
-                    <span className="nf-chip" style={{ background: "transparent", border: "1px solid var(--nf-line-strong)", color: "rgba(220,227,229,0.8)", fontSize: 10 }}>e-Wallet</span>
-                    <span className="nf-chip" style={{ background: "transparent", border: "1px solid var(--nf-line-strong)", color: "rgba(220,227,229,0.8)", fontSize: 10 }}>Visa / Mastercard</span>
+                    <span className="nf-chip" style={{ background: "transparent", border: "1px solid var(--nf-line-strong)", color: "rgba(31,41,51,0.8)", fontSize: 10 }}>Bank EFT</span>
+                    <span className="nf-chip" style={{ background: "transparent", border: "1px solid var(--nf-line-strong)", color: "rgba(31,41,51,0.8)", fontSize: 10 }}>e-Wallet</span>
+                    <span className="nf-chip" style={{ background: "transparent", border: "1px solid var(--nf-line-strong)", color: "rgba(31,41,51,0.8)", fontSize: 10 }}>Visa / Mastercard</span>
                   </div>
                 </div>
               </div>
@@ -223,7 +223,7 @@ export function CampaignDetail() {
                   <ShieldCheck size={20} style={{ color: "var(--nf-mint)" }} />
                   <span className="nf-display" style={{ fontSize: 18 }}>Trust & Safety</span>
                 </div>
-                <ul className="flex flex-col gap-3" style={{ fontSize: 13, color: "rgba(220,227,229,0.7)" }}>
+                <ul className="flex flex-col gap-3" style={{ fontSize: 13, color: "rgba(31,41,51,0.7)" }}>
                   <li className="flex gap-2">
                     <CheckCircle2 size={14} style={{ color: "var(--nf-mint)", marginTop: 2, flexShrink: 0 }} />
                     <span>Identity of organizer verified via Namibian ID.</span>

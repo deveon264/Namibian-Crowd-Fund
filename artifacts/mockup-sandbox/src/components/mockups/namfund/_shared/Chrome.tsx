@@ -8,7 +8,7 @@ export function SiteHeader({ active }: { active?: string }) {
     <header
       style={{
         borderBottom: "1px solid var(--nf-line)",
-        background: "rgba(11,26,35,0.85)",
+        background: "rgba(251,247,236,0.85)",
         backdropFilter: "blur(10px)",
         position: "sticky",
         top: 0,
@@ -26,7 +26,7 @@ export function SiteHeader({ active }: { active?: string }) {
                 style={{
                   fontSize: 13,
                   fontWeight: active === item ? 600 : 500,
-                  color: active === item ? "var(--nf-mint)" : "rgba(220,227,229,0.75)",
+                  color: active === item ? "var(--nf-mint)" : "rgba(31,41,51,0.75)",
                   textDecoration: "none",
                 }}
               >
@@ -39,15 +39,15 @@ export function SiteHeader({ active }: { active?: string }) {
           <div
             className="flex items-center gap-2"
             style={{
-              background: "rgba(220,227,229,0.06)",
+              background: "rgba(31,41,51,0.06)",
               border: "1px solid var(--nf-line)",
               borderRadius: 10,
               padding: "8px 12px",
               width: 240,
             }}
           >
-            <Search size={14} style={{ color: "rgba(220,227,229,0.5)" }} />
-            <span style={{ fontSize: 12, color: "rgba(220,227,229,0.5)" }}>Search campaigns…</span>
+            <Search size={14} style={{ color: "rgba(31,41,51,0.5)" }} />
+            <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>Search campaigns…</span>
           </div>
           <button className="nf-btn nf-btn-ghost" style={{ padding: "10px 14px", fontSize: 13 }}>Sign in</button>
           <button className="nf-btn nf-btn-primary" style={{ padding: "10px 16px", fontSize: 13 }}>
@@ -65,7 +65,7 @@ export function AppHeader({ active }: { active?: string }) {
     <header
       style={{
         borderBottom: "1px solid var(--nf-line)",
-        background: "rgba(11,26,35,0.85)",
+        background: "rgba(251,247,236,0.85)",
         backdropFilter: "blur(10px)",
       }}
     >
@@ -80,7 +80,7 @@ export function AppHeader({ active }: { active?: string }) {
                 style={{
                   fontSize: 13,
                   fontWeight: active === item ? 600 : 500,
-                  color: active === item ? "var(--nf-mint)" : "rgba(220,227,229,0.7)",
+                  color: active === item ? "var(--nf-mint)" : "rgba(31,41,51,0.7)",
                   textDecoration: "none",
                   paddingBottom: 4,
                   borderBottom: active === item ? "2px solid var(--nf-mint)" : "2px solid transparent",
@@ -92,7 +92,7 @@ export function AppHeader({ active }: { active?: string }) {
           </nav>
         </div>
         <div className="flex items-center gap-4">
-          <Bell size={16} style={{ color: "rgba(220,227,229,0.7)" }} />
+          <Bell size={16} style={{ color: "rgba(31,41,51,0.7)" }} />
           <div
             className="flex items-center gap-2"
             style={{ padding: "6px 10px", border: "1px solid var(--nf-line)", borderRadius: 999 }}
@@ -108,7 +108,7 @@ export function AppHeader({ active }: { active?: string }) {
               TS
             </div>
             <span style={{ fontSize: 12, color: "var(--nf-paper)", fontWeight: 500 }}>Tangeni S.</span>
-            <ChevronDown size={12} style={{ color: "rgba(220,227,229,0.6)" }} />
+            <ChevronDown size={12} style={{ color: "rgba(31,41,51,0.6)" }} />
           </div>
         </div>
       </div>
@@ -123,7 +123,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-4 gap-10" style={{ paddingBottom: 32, borderBottom: "1px solid var(--nf-line)" }}>
           <div style={{ gridColumn: "span 1" }}>
             <NamFundLogo />
-            <p style={{ fontSize: 12, color: "rgba(220,227,229,0.6)", marginTop: 14, lineHeight: 1.6 }}>
+            <p style={{ fontSize: 12, color: "rgba(31,41,51,0.6)", marginTop: 14, lineHeight: 1.6 }}>
               Crowdfunding made for Namibia. Raise for what matters — from Windhoek to Walvis Bay.
             </p>
           </div>
@@ -138,15 +138,15 @@ export function SiteFooter() {
               </div>
               <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 8 }}>
                 {col.links.map((l) => (
-                  <li key={l}><a href="#" style={{ fontSize: 13, color: "rgba(220,227,229,0.7)", textDecoration: "none" }}>{l}</a></li>
+                  <li key={l}><a href="#" style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", textDecoration: "none" }}>{l}</a></li>
                 ))}
               </ul>
             </div>
           ))}
         </div>
         <div className="flex items-center justify-between" style={{ paddingTop: 24 }}>
-          <span style={{ fontSize: 12, color: "rgba(220,227,229,0.5)" }}>© 2026 NamFund (Pty) Ltd. Windhoek, Namibia.</span>
-          <div className="flex items-center gap-5" style={{ fontSize: 12, color: "rgba(220,227,229,0.5)" }}>
+          <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>© 2026 NamFund (Pty) Ltd. Windhoek, Namibia.</span>
+          <div className="flex items-center gap-5" style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>
             <a href="#" style={{ color: "inherit", textDecoration: "none" }}>Privacy</a>
             <a href="#" style={{ color: "inherit", textDecoration: "none" }}>Terms</a>
             <a href="#" style={{ color: "inherit", textDecoration: "none" }}>POPIA</a>

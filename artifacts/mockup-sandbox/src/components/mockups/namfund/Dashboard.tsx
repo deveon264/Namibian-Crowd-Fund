@@ -16,7 +16,7 @@ export function Dashboard() {
           <h1 className="nf-display" style={{ fontSize: 32, color: "var(--nf-paper)", marginBottom: 8 }}>
             Good morning, Tangeni
           </h1>
-          <p style={{ color: "rgba(220,227,229,0.7)", fontSize: 14 }}>
+          <p style={{ color: "rgba(31,41,51,0.7)", fontSize: 14 }}>
             {today}
           </p>
         </div>
@@ -25,8 +25,8 @@ export function Dashboard() {
         <div className="grid grid-cols-4 gap-6" style={{ marginBottom: 40 }}>
           <div className="nf-card" style={{ padding: 24 }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 16 }}>
-              <div style={{ fontSize: 13, color: "rgba(220,227,229,0.7)", fontWeight: 500 }}>Total raised</div>
-              <div style={{ background: "rgba(156,201,194,0.15)", color: "var(--nf-mint)", padding: "4px 8px", borderRadius: 6, fontSize: 12, fontWeight: 600, display: "flex", alignItems: "center", gap: 4 }}>
+              <div style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", fontWeight: 500 }}>Total raised</div>
+              <div style={{ background: "rgba(127,191,163,0.15)", color: "var(--nf-mint)", padding: "4px 8px", borderRadius: 6, fontSize: 12, fontWeight: 600, display: "flex", alignItems: "center", gap: 4 }}>
                 <TrendingUp size={14} /> +12%
               </div>
             </div>
@@ -34,17 +34,17 @@ export function Dashboard() {
           </div>
           
           <div className="nf-card" style={{ padding: 24 }}>
-            <div style={{ fontSize: 13, color: "rgba(220,227,229,0.7)", fontWeight: 500, marginBottom: 16 }}>Active campaigns</div>
+            <div style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", fontWeight: 500, marginBottom: 16 }}>Active campaigns</div>
             <div className="nf-display" style={{ fontSize: 28, color: "var(--nf-paper)" }}>3</div>
           </div>
 
           <div className="nf-card" style={{ padding: 24 }}>
-            <div style={{ fontSize: 13, color: "rgba(220,227,229,0.7)", fontWeight: 500, marginBottom: 16 }}>Total donors</div>
+            <div style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", fontWeight: 500, marginBottom: 16 }}>Total donors</div>
             <div className="nf-display" style={{ fontSize: 28, color: "var(--nf-paper)" }}>384</div>
           </div>
 
           <div className="nf-card" style={{ padding: 24 }}>
-            <div style={{ fontSize: 13, color: "rgba(220,227,229,0.7)", fontWeight: 500, marginBottom: 16 }}>Pending withdrawal</div>
+            <div style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", fontWeight: 500, marginBottom: 16 }}>Pending withdrawal</div>
             <div className="nf-display" style={{ fontSize: 28, color: "var(--nf-paper)" }}>N$ 12,000</div>
           </div>
         </div>
@@ -97,12 +97,12 @@ export function Dashboard() {
                         </div>
                         <div className="flex-1">
                           <h3 style={{ fontSize: 15, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 4 }}>{camp.title}</h3>
-                          <p style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>{camp.location}</p>
+                          <p style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>{camp.location}</p>
                         </div>
                         <div style={{ width: 140 }}>
                           <div className="flex justify-between items-baseline mb-2" style={{ fontSize: 12 }}>
                             <span style={{ color: "var(--nf-paper)", fontWeight: 500 }}>N$ {camp.raised.toLocaleString()}</span>
-                            <span style={{ color: "rgba(220,227,229,0.5)" }}>/ {camp.goal.toLocaleString()}</span>
+                            <span style={{ color: "rgba(31,41,51,0.5)" }}>/ {camp.goal.toLocaleString()}</span>
                           </div>
                           <div className="nf-progress-track" style={{ height: 6 }}>
                             <div className="nf-progress-fill" style={{ width: `${pct}%`, background: camp.status === "Goal reached" ? "var(--nf-mint)" : undefined }} />
@@ -110,7 +110,7 @@ export function Dashboard() {
                         </div>
                         <div style={{ width: 110, textAlign: "right" }}>
                           <span className="nf-chip" style={{ 
-                            background: camp.status === "Goal reached" ? "rgba(156,201,194,0.12)" : "rgba(220,227,229,0.06)",
+                            background: camp.status === "Goal reached" ? "rgba(127,191,163,0.12)" : "rgba(31,41,51,0.06)",
                             color: camp.status === "Goal reached" ? "var(--nf-mint)" : "var(--nf-silver)",
                             borderColor: "transparent"
                           }}>
@@ -137,12 +137,12 @@ export function Dashboard() {
               <div className="nf-card" style={{ overflow: "hidden" }}>
                 <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: 13 }}>
                   <thead>
-                    <tr style={{ borderBottom: "1px solid var(--nf-line)", background: "rgba(220,227,229,0.02)" }}>
-                      <th style={{ padding: "16px 20px", color: "rgba(220,227,229,0.6)", fontWeight: 500 }}>Donor</th>
-                      <th style={{ padding: "16px 20px", color: "rgba(220,227,229,0.6)", fontWeight: 500 }}>Campaign</th>
-                      <th style={{ padding: "16px 20px", color: "rgba(220,227,229,0.6)", fontWeight: 500 }}>Amount</th>
-                      <th style={{ padding: "16px 20px", color: "rgba(220,227,229,0.6)", fontWeight: 500 }}>Method</th>
-                      <th style={{ padding: "16px 20px", color: "rgba(220,227,229,0.6)", fontWeight: 500 }}>Time</th>
+                    <tr style={{ borderBottom: "1px solid var(--nf-line)", background: "rgba(31,41,51,0.02)" }}>
+                      <th style={{ padding: "16px 20px", color: "rgba(31,41,51,0.6)", fontWeight: 500 }}>Donor</th>
+                      <th style={{ padding: "16px 20px", color: "rgba(31,41,51,0.6)", fontWeight: 500 }}>Campaign</th>
+                      <th style={{ padding: "16px 20px", color: "rgba(31,41,51,0.6)", fontWeight: 500 }}>Amount</th>
+                      <th style={{ padding: "16px 20px", color: "rgba(31,41,51,0.6)", fontWeight: 500 }}>Method</th>
+                      <th style={{ padding: "16px 20px", color: "rgba(31,41,51,0.6)", fontWeight: 500 }}>Time</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -156,10 +156,10 @@ export function Dashboard() {
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: "1px solid var(--nf-line)", transition: "background 0.2s" }} className="hover:bg-white/5">
                         <td style={{ padding: "16px 20px", color: "var(--nf-paper)", fontWeight: 500 }}>{row.name}</td>
-                        <td style={{ padding: "16px 20px", color: "rgba(220,227,229,0.7)" }}>{row.camp}</td>
+                        <td style={{ padding: "16px 20px", color: "rgba(31,41,51,0.7)" }}>{row.camp}</td>
                         <td style={{ padding: "16px 20px", color: "var(--nf-mint)", fontWeight: 600 }}>N$ {row.amt}</td>
-                        <td style={{ padding: "16px 20px", color: "rgba(220,227,229,0.7)" }}>{row.method}</td>
-                        <td style={{ padding: "16px 20px", color: "rgba(220,227,229,0.5)" }}>{row.time}</td>
+                        <td style={{ padding: "16px 20px", color: "rgba(31,41,51,0.7)" }}>{row.method}</td>
+                        <td style={{ padding: "16px 20px", color: "rgba(31,41,51,0.5)" }}>{row.time}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -176,7 +176,7 @@ export function Dashboard() {
             <div className="nf-card" style={{ padding: 24 }}>
               <div style={{ marginBottom: 20 }}>
                 <h3 style={{ fontSize: 16, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 4 }}>Donations this month</h3>
-                <p style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>N$ 45,200 raised in October</p>
+                <p style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>N$ 45,200 raised in October</p>
               </div>
               <div style={{ height: 140, position: "relative", display: "flex", alignItems: "flex-end" }}>
                 {/* SVG Sparkline */}
@@ -202,41 +202,41 @@ export function Dashboard() {
               </div>
               
               <div style={{ padding: "16px 24px", borderBottom: "1px solid var(--nf-line)", display: "flex", gap: 16 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(220,227,229,0.08)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(31,41,51,0.08)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                   <Clock size={16} color="var(--nf-silver)" />
                 </div>
                 <div style={{ flex: 1 }}>
                   <div className="flex justify-between items-center mb-1">
                     <span style={{ fontSize: 14, fontWeight: 600, color: "var(--nf-paper)" }}>N$ 12,000</span>
-                    <span style={{ fontSize: 12, color: "rgba(220,227,229,0.5)" }}>Pending</span>
+                    <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>Pending</span>
                   </div>
-                  <div style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>FNB Namibia •••• 4589</div>
+                  <div style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>FNB Namibia •••• 4589</div>
                 </div>
               </div>
 
               <div style={{ padding: "16px 24px", borderBottom: "1px solid var(--nf-line)", display: "flex", gap: 16 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(156,201,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                   <CheckCircle2 size={16} color="var(--nf-mint)" />
                 </div>
                 <div style={{ flex: 1 }}>
                   <div className="flex justify-between items-center mb-1">
                     <span style={{ fontSize: 14, fontWeight: 500, color: "var(--nf-paper)" }}>N$ 45,000</span>
-                    <span style={{ fontSize: 12, color: "rgba(220,227,229,0.5)" }}>12 Oct</span>
+                    <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>12 Oct</span>
                   </div>
-                  <div style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>Bank Windhoek •••• 1120</div>
+                  <div style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>Bank Windhoek •••• 1120</div>
                 </div>
               </div>
 
               <div style={{ padding: "16px 24px", display: "flex", gap: 16 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(156,201,194,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                   <CheckCircle2 size={16} color="var(--nf-mint)" />
                 </div>
                 <div style={{ flex: 1 }}>
                   <div className="flex justify-between items-center mb-1">
                     <span style={{ fontSize: 14, fontWeight: 500, color: "var(--nf-paper)" }}>N$ 10,500</span>
-                    <span style={{ fontSize: 12, color: "rgba(220,227,229,0.5)" }}>04 Oct</span>
+                    <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>04 Oct</span>
                   </div>
-                  <div style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>FNB Namibia •••• 4589</div>
+                  <div style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>FNB Namibia •••• 4589</div>
                 </div>
               </div>
               
@@ -246,23 +246,23 @@ export function Dashboard() {
             </div>
 
             {/* Action Items */}
-            <div className="nf-card" style={{ padding: 24, background: "linear-gradient(180deg, rgba(20,62,78,0.8) 0%, rgba(15,42,54,0.8) 100%)" }}>
+            <div className="nf-card" style={{ padding: 24, background: "linear-gradient(180deg, rgba(200,229,214,0.8) 0%, rgba(229,235,196,0.8) 100%)" }}>
               <div className="flex items-center gap-2 mb-4">
                 <AlertCircle size={18} color="var(--nf-mint)" />
                 <h3 style={{ fontSize: 16, fontWeight: 600, color: "var(--nf-paper)" }}>Action items</h3>
               </div>
               
               <div className="flex flex-col gap-3">
-                <div className="flex items-start gap-3" style={{ background: "rgba(11,26,35,0.4)", padding: 12, borderRadius: 8 }}>
+                <div className="flex items-start gap-3" style={{ background: "rgba(251,247,236,0.4)", padding: 12, borderRadius: 8 }}>
                   <div style={{ width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--nf-line-strong)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }} />
                   <div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 2 }}>Verify your identity</div>
-                    <div style={{ fontSize: 12, color: "rgba(220,227,229,0.6)", marginBottom: 6 }}>Required to receive payouts.</div>
+                    <div style={{ fontSize: 12, color: "rgba(31,41,51,0.6)", marginBottom: 6 }}>Required to receive payouts.</div>
                     <a href="#" style={{ fontSize: 12, color: "var(--nf-mint)", textDecoration: "none", fontWeight: 500 }}>Upload ID →</a>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3" style={{ background: "rgba(11,26,35,0.4)", padding: 12, borderRadius: 8 }}>
+                <div className="flex items-start gap-3" style={{ background: "rgba(251,247,236,0.4)", padding: 12, borderRadius: 8 }}>
                   <div style={{ width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--nf-mint)", background: "var(--nf-mint)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }}>
                     <Check size={12} color="var(--nf-ink)" strokeWidth={3} />
                   </div>
@@ -271,7 +271,7 @@ export function Dashboard() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3" style={{ background: "rgba(11,26,35,0.4)", padding: 12, borderRadius: 8 }}>
+                <div className="flex items-start gap-3" style={{ background: "rgba(251,247,236,0.4)", padding: 12, borderRadius: 8 }}>
                   <div style={{ width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--nf-line-strong)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }} />
                   <div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 2 }}>Respond to 2 messages</div>

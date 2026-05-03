@@ -6,7 +6,7 @@ export function NamFundLogo({ size = 28 }: { size?: number }) {
           d="M16 2 L28 9 L28 23 L16 30 L4 23 L4 9 Z"
           stroke="var(--nf-mint)"
           strokeWidth="1.5"
-          fill="rgba(156,201,194,0.08)"
+          fill="rgba(127,191,163,0.08)"
         />
         <path
           d="M11 22 L11 11 L21 21 L21 10"
@@ -43,7 +43,7 @@ export function CampaignProgress({
           <div className="nf-display" style={{ fontSize: 26, fontWeight: 700, color: "var(--nf-paper)" }}>
             N$ {raised.toLocaleString()}
           </div>
-          <div style={{ fontSize: 12, color: "rgba(220,227,229,0.6)", marginTop: 2 }}>
+          <div style={{ fontSize: 12, color: "rgba(31,41,51,0.6)", marginTop: 2 }}>
             raised of N$ {goal.toLocaleString()} goal
           </div>
         </div>
@@ -52,9 +52,9 @@ export function CampaignProgress({
       <div className="nf-progress-track">
         <div className="nf-progress-fill" style={{ width: `${pct}%` }} />
       </div>
-      <div className="flex items-center gap-4 mt-3" style={{ fontSize: 12, color: "rgba(220,227,229,0.65)" }}>
+      <div className="flex items-center gap-4 mt-3" style={{ fontSize: 12, color: "rgba(31,41,51,0.65)" }}>
         <span><strong style={{ color: "var(--nf-paper)" }}>{donors}</strong> donors</span>
-        <span style={{ width: 3, height: 3, borderRadius: "50%", background: "rgba(220,227,229,0.3)" }} />
+        <span style={{ width: 3, height: 3, borderRadius: "50%", background: "rgba(31,41,51,0.3)" }} />
         <span><strong style={{ color: "var(--nf-paper)" }}>{daysLeft}</strong> days left</span>
       </div>
     </div>

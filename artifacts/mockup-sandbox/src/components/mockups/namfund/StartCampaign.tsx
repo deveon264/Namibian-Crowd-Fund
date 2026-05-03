@@ -43,14 +43,14 @@ export function StartCampaign() {
                       justifyContent: "center",
                       fontSize: "14px",
                       fontWeight: 600,
-                      background: step.status === "complete" ? "var(--nf-mint)" : step.status === "active" ? "rgba(156,201,194,0.15)" : "rgba(220,227,229,0.06)",
+                      background: step.status === "complete" ? "var(--nf-mint)" : step.status === "active" ? "rgba(127,191,163,0.15)" : "rgba(31,41,51,0.06)",
                       color: step.status === "complete" ? "var(--nf-ink)" : step.status === "active" ? "var(--nf-mint)" : "var(--nf-paper)",
                       border: step.status === "active" ? "1px solid var(--nf-mint)" : "1px solid transparent",
                     }}
                   >
                     {step.status === "complete" ? <Check size={16} strokeWidth={3} /> : step.id}
                   </div>
-                  <div style={{ fontSize: "16px", fontWeight: step.status === "active" ? 600 : 500, color: step.status === "active" ? "var(--nf-paper)" : "rgba(220,227,229,0.7)" }}>
+                  <div style={{ fontSize: "16px", fontWeight: step.status === "active" ? 600 : 500, color: step.status === "active" ? "var(--nf-paper)" : "rgba(31,41,51,0.7)" }}>
                     {step.title}
                   </div>
                 </div>
@@ -61,7 +61,7 @@ export function StartCampaign() {
                       
                       {/* Form Fields */}
                       <div>
-                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(220,227,229,0.85)" }}>
+                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(31,41,51,0.85)" }}>
                           Campaign title
                         </label>
                         <input
@@ -70,13 +70,13 @@ export function StartCampaign() {
                           onChange={(e) => setTitle(e.target.value)}
                           placeholder="What is your campaign about?"
                         />
-                        <div style={{ fontSize: "12px", color: "rgba(220,227,229,0.5)", marginTop: "6px" }}>
+                        <div style={{ fontSize: "12px", color: "rgba(31,41,51,0.5)", marginTop: "6px" }}>
                           Keep it clear and specific.
                         </div>
                       </div>
 
                       <div>
-                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(220,227,229,0.85)" }}>
+                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(31,41,51,0.85)" }}>
                           Short tagline
                         </label>
                         <input
@@ -88,7 +88,7 @@ export function StartCampaign() {
                       </div>
 
                       <div>
-                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(220,227,229,0.85)" }}>
+                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(31,41,51,0.85)" }}>
                           Full story
                         </label>
                         <textarea
@@ -102,19 +102,19 @@ export function StartCampaign() {
 
                       {/* Media Upload */}
                       <div>
-                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(220,227,229,0.85)" }}>
+                        <label style={{ display: "block", fontSize: "14px", fontWeight: 500, marginBottom: "8px", color: "rgba(31,41,51,0.85)" }}>
                           Photos
                         </label>
                         <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
                           <div style={{ position: "relative", aspectRatio: "4/3", borderRadius: "10px", overflow: "hidden", border: "1px solid var(--nf-line-strong)" }}>
                             <img src="https://images.unsplash.com/photo-1579386341270-e67c85ba46b6?w=800&auto=format&fit=crop" alt="Student" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(11,26,35,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
+                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(251,247,236,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
                               <X size={14} />
                             </button>
                           </div>
                           <div style={{ position: "relative", aspectRatio: "4/3", borderRadius: "10px", overflow: "hidden", border: "1px solid var(--nf-line-strong)" }}>
                             <img src="https://images.unsplash.com/photo-1544928147-79a2dbc1f389?w=800&auto=format&fit=crop" alt="Campus" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(11,26,35,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
+                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(251,247,236,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
                               <X size={14} />
                             </button>
                           </div>
@@ -122,8 +122,8 @@ export function StartCampaign() {
                             style={{
                               aspectRatio: "4/3",
                               borderRadius: "10px",
-                              border: "1px dashed rgba(220,227,229,0.3)",
-                              background: "rgba(220,227,229,0.02)",
+                              border: "1px dashed rgba(31,41,51,0.3)",
+                              background: "rgba(31,41,51,0.02)",
                               display: "flex",
                               flexDirection: "column",
                               alignItems: "center",
@@ -144,7 +144,7 @@ export function StartCampaign() {
                       <div className="nf-card" style={{ padding: "20px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                         <div>
                           <div style={{ fontSize: "14px", fontWeight: 600, color: "var(--nf-paper)", marginBottom: "4px" }}>Who is the beneficiary?</div>
-                          <div style={{ fontSize: "13px", color: "rgba(220,227,229,0.6)" }}>Funds will be raised for yourself.</div>
+                          <div style={{ fontSize: "13px", color: "rgba(31,41,51,0.6)" }}>Funds will be raised for yourself.</div>
                         </div>
                         <button className="nf-btn nf-btn-ghost" style={{ padding: "8px 12px", fontSize: "13px" }}>Change</button>
                       </div>
@@ -164,7 +164,7 @@ export function StartCampaign() {
 
         {/* Right Preview Area */}
         <div style={{ width: "380px", flexShrink: 0, position: "sticky", top: "100px" }}>
-          <div style={{ fontSize: "13px", fontWeight: 600, letterSpacing: "0.05em", textTransform: "uppercase", color: "rgba(220,227,229,0.5)", marginBottom: "16px" }}>
+          <div style={{ fontSize: "13px", fontWeight: 600, letterSpacing: "0.05em", textTransform: "uppercase", color: "rgba(31,41,51,0.5)", marginBottom: "16px" }}>
             Preview
           </div>
           
@@ -180,14 +180,14 @@ export function StartCampaign() {
             <div style={{ padding: "24px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
                 <span className="nf-chip">Education</span>
-                <span style={{ fontSize: "12px", color: "rgba(220,227,229,0.5)" }}>Windhoek</span>
+                <span style={{ fontSize: "12px", color: "rgba(31,41,51,0.5)" }}>Windhoek</span>
               </div>
               
               <h3 className="nf-display" style={{ fontSize: "20px", marginBottom: "12px", lineHeight: 1.3 }}>
                 {title || "Campaign Title"}
               </h3>
               
-              <p style={{ fontSize: "14px", color: "rgba(220,227,229,0.7)", lineHeight: 1.5, marginBottom: "20px", display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
+              <p style={{ fontSize: "14px", color: "rgba(31,41,51,0.7)", lineHeight: 1.5, marginBottom: "20px", display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>
                 {tagline || "Your short tagline will appear here."}
               </p>
 
@@ -197,7 +197,7 @@ export function StartCampaign() {
                     <div className="nf-display" style={{ fontSize: "20px", fontWeight: 700, color: "var(--nf-paper)" }}>
                       N$ 0
                     </div>
-                    <div style={{ fontSize: "12px", color: "rgba(220,227,229,0.6)", marginTop: 2 }}>
+                    <div style={{ fontSize: "12px", color: "rgba(31,41,51,0.6)", marginTop: 2 }}>
                       raised of N$ 45,000 goal
                     </div>
                   </div>
@@ -219,7 +219,7 @@ export function StartCampaign() {
           bottom: 0, 
           left: 0, 
           right: 0, 
-          background: "rgba(11,26,35,0.9)", 
+          background: "rgba(251,247,236,0.9)", 
           backdropFilter: "blur(12px)", 
           borderTop: "1px solid var(--nf-line)", 
           padding: "20px 32px",

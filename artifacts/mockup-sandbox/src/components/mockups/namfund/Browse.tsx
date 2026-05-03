@@ -139,7 +139,7 @@ export function Browse() {
           {/* Header */}
           <div className="mb-12">
             <h1 className="nf-display" style={{ fontSize: 48, marginBottom: 16 }}>Discover campaigns</h1>
-            <p style={{ fontSize: 18, color: "rgba(220,227,229,0.7)", maxWidth: 600, lineHeight: 1.5 }}>
+            <p style={{ fontSize: 18, color: "rgba(31,41,51,0.7)", maxWidth: 600, lineHeight: 1.5 }}>
               Browse verified campaigns from across Namibia. Your support can change a life today.
             </p>
           </div>
@@ -197,14 +197,14 @@ export function Browse() {
                     className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
                     style={{ backgroundImage: `url(${campaign.image})` }}
                   />
-                  <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(11,26,35,0.4) 0%, transparent 40%)" }} />
+                  <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(251,247,236,0.4) 0%, transparent 40%)" }} />
                   <div className="absolute top-4 left-4 flex gap-2">
                     {campaign.urgent && (
-                      <span className="nf-chip" style={{ background: "rgba(220, 38, 38, 0.2)", color: "#fca5a5", borderColor: "rgba(220, 38, 38, 0.3)" }}>
+                      <span className="nf-chip" style={{ background: "rgba(220,38,38,0.2)", color: "#9b2c2c", borderColor: "rgba(220,38,38,0.3)" }}>
                         Urgent
                       </span>
                     )}
-                    <span className="nf-chip" style={{ background: "rgba(11, 26, 35, 0.6)", color: "var(--nf-paper)", borderColor: "var(--nf-line-strong)", backdropFilter: "blur(4px)" }}>
+                    <span className="nf-chip" style={{ background: "rgba(251,247,236,0.6)", color: "var(--nf-paper)", borderColor: "var(--nf-line-strong)", backdropFilter: "blur(4px)" }}>
                       {campaign.category}
                     </span>
                   </div>
@@ -215,9 +215,9 @@ export function Browse() {
                     {campaign.title}
                   </h3>
                   
-                  <div className="flex items-center gap-2 mb-6" style={{ fontSize: 13, color: "rgba(220,227,229,0.6)" }}>
+                  <div className="flex items-center gap-2 mb-6" style={{ fontSize: 13, color: "rgba(31,41,51,0.6)" }}>
                     <span>By {campaign.organizer}</span>
-                    <span style={{ width: 3, height: 3, borderRadius: "50%", background: "rgba(220,227,229,0.3)" }} />
+                    <span style={{ width: 3, height: 3, borderRadius: "50%", background: "rgba(31,41,51,0.3)" }} />
                     <div className="flex items-center gap-1">
                       <MapPin size={12} />
                       <span>{campaign.location}</span>
@@ -235,7 +235,7 @@ export function Browse() {
                     <button 
                       className="nf-btn w-full mt-6 flex justify-between items-center" 
                       style={{ 
-                        background: "rgba(220,227,229,0.04)", 
+                        background: "rgba(31,41,51,0.04)", 
                         border: "1px solid var(--nf-line-strong)",
                         color: "var(--nf-paper)"
                       }}
