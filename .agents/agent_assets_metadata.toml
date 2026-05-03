@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "e9ooYf_jRv4GlZ6wrvKK7"
+uri = "file://attached_assets/screenshots/a59aca51-6c15-489c-8d5e-6cb5959318ce-00-2p3utdpe8u1rd_worf_replit_dev_mockup_preview_namfund_LandingEditorial.png"
+type = "image"
+title = "Variant 1 — Editorial Refined"
+
+[[outputs]]
+id = "4taLgzblkAQhyYsWABacQ"
+uri = "file://attached_assets/screenshots/a59aca51-6c15-489c-8d5e-6cb5959318ce-00-2p3utdpe8u1rd_worf_replit_dev_mockup_preview_namfund_LandingShowcase.png"
+type = "image"
+title = "Variant 2 — Warm Showcase"
