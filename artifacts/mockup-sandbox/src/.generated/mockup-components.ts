@@ -5,6 +5,8 @@ export const modules: ModuleMap = {
   "./components/mockups/namfund/CampaignDetail.tsx": () => import("../components/mockups/namfund/CampaignDetail.tsx"),
   "./components/mockups/namfund/Dashboard.tsx": () => import("../components/mockups/namfund/Dashboard.tsx"),
   "./components/mockups/namfund/Donate.tsx": () => import("../components/mockups/namfund/Donate.tsx"),
+  "./components/mockups/namfund/DonateMobile.tsx": () => import("../components/mockups/namfund/DonateMobile.tsx"),
   "./components/mockups/namfund/Landing.tsx": () => import("../components/mockups/namfund/Landing.tsx"),
+  "./components/mockups/namfund/LandingMobile.tsx": () => import("../components/mockups/namfund/LandingMobile.tsx"),
   "./components/mockups/namfund/StartCampaign.tsx": () => import("../components/mockups/namfund/StartCampaign.tsx")
 };
