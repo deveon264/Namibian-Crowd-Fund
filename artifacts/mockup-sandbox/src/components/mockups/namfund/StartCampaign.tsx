@@ -43,7 +43,7 @@ export function StartCampaign() {
                       justifyContent: "center",
                       fontSize: "14px",
                       fontWeight: 600,
-                      background: step.status === "complete" ? "var(--nf-mint)" : step.status === "active" ? "rgba(127,191,163,0.15)" : "rgba(31,41,51,0.06)",
+                      background: step.status === "complete" ? "var(--nf-mint)" : step.status === "active" ? "rgba(90,136,171,0.15)" : "rgba(31,41,51,0.06)",
                       color: step.status === "complete" ? "var(--nf-ink)" : step.status === "active" ? "var(--nf-mint)" : "var(--nf-paper)",
                       border: step.status === "active" ? "1px solid var(--nf-mint)" : "1px solid transparent",
                     }}
@@ -108,13 +108,13 @@ export function StartCampaign() {
                         <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "16px" }}>
                           <div style={{ position: "relative", aspectRatio: "4/3", borderRadius: "10px", overflow: "hidden", border: "1px solid var(--nf-line-strong)" }}>
                             <img src="https://images.unsplash.com/photo-1579386341270-e67c85ba46b6?w=800&auto=format&fit=crop" alt="Student" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(251,247,236,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
+                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(251,248,236,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
                               <X size={14} />
                             </button>
                           </div>
                           <div style={{ position: "relative", aspectRatio: "4/3", borderRadius: "10px", overflow: "hidden", border: "1px solid var(--nf-line-strong)" }}>
                             <img src="https://images.unsplash.com/photo-1544928147-79a2dbc1f389?w=800&auto=format&fit=crop" alt="Campus" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(251,247,236,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
+                            <button style={{ position: "absolute", top: "8px", right: "8px", background: "rgba(251,248,236,0.7)", border: "none", color: "#fff", width: "24px", height: "24px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", backdropFilter: "blur(4px)" }}>
                               <X size={14} />
                             </button>
                           </div>
@@ -219,7 +219,7 @@ export function StartCampaign() {
           bottom: 0, 
           left: 0, 
           right: 0, 
-          background: "rgba(251,247,236,0.9)", 
+          background: "rgba(251,248,236,0.9)", 
           backdropFilter: "blur(12px)", 
           borderTop: "1px solid var(--nf-line)", 
           padding: "20px 32px",

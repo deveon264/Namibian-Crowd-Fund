@@ -8,7 +8,7 @@ export function SiteHeader({ active }: { active?: string }) {
     <header
       style={{
         borderBottom: "1px solid var(--nf-line)",
-        background: "rgba(251,247,236,0.85)",
+        background: "rgba(251,248,236,0.85)",
         backdropFilter: "blur(10px)",
         position: "sticky",
         top: 0,
@@ -65,7 +65,7 @@ export function AppHeader({ active }: { active?: string }) {
     <header
       style={{
         borderBottom: "1px solid var(--nf-line)",
-        background: "rgba(251,247,236,0.85)",
+        background: "rgba(251,248,236,0.85)",
         backdropFilter: "blur(10px)",
       }}
     >

@@ -6,7 +6,7 @@ export function NamFundLogo({ size = 28 }: { size?: number }) {
           d="M16 2 L28 9 L28 23 L16 30 L4 23 L4 9 Z"
           stroke="var(--nf-mint)"
           strokeWidth="1.5"
-          fill="rgba(127,191,163,0.08)"
+          fill="rgba(90,136,171,0.08)"
         />
         <path
           d="M11 22 L11 11 L21 21 L21 10"

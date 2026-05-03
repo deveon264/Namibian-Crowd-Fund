@@ -21,7 +21,7 @@ export function Landing() {
               right: -200, 
               width: 600, 
               height: 600, 
-              background: "radial-gradient(circle, rgba(127,191,163,0.15) 0%, transparent 70%)",
+              background: "radial-gradient(circle, rgba(90,136,171,0.15) 0%, transparent 70%)",
               zIndex: -1 
             }} />
             
@@ -102,7 +102,7 @@ export function Landing() {
         </section>
 
         {/* Trust Signals */}
-        <section style={{ borderTop: "1px solid var(--nf-line)", borderBottom: "1px solid var(--nf-line)", background: "rgba(229,235,196,0.3)" }}>
+        <section style={{ borderTop: "1px solid var(--nf-line)", borderBottom: "1px solid var(--nf-line)", background: "rgba(248,236,184,0.3)" }}>
           <div className="flex justify-between items-center" style={{ maxWidth: 1200, margin: "0 auto", padding: "40px 32px" }}>
             <div>
               <div className="nf-display" style={{ fontSize: 36, color: "var(--nf-mint)" }}>N$ 2.4M+</div>
@@ -213,7 +213,7 @@ export function Landing() {
 
             <div className="grid grid-cols-3 gap-12 text-left">
               <div className="nf-card" style={{ padding: 32 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
+                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(90,136,171,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
                   <Heart size={24} color="var(--nf-mint)" />
                 </div>
                 <h3 style={{ fontSize: 20, fontWeight: 600, marginBottom: 12 }}>1. Create your campaign</h3>
@@ -222,7 +222,7 @@ export function Landing() {
                 </p>
               </div>
               <div className="nf-card" style={{ padding: 32 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
+                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(90,136,171,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
                   <Globe size={24} color="var(--nf-mint)" />
                 </div>
                 <h3 style={{ fontSize: 20, fontWeight: 600, marginBottom: 12 }}>2. Share with everyone</h3>
@@ -231,7 +231,7 @@ export function Landing() {
                 </p>
               </div>
               <div className="nf-card" style={{ padding: 32 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
+                <div style={{ width: 48, height: 48, borderRadius: 12, background: "rgba(90,136,171,0.1)", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 24 }}>
                   <Shield size={24} color="var(--nf-mint)" />
                 </div>
                 <h3 style={{ fontSize: 20, fontWeight: 600, marginBottom: 12 }}>3. Receive funds securely</h3>

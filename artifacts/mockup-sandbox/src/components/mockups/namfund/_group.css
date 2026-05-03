@@ -1,25 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&display=swap');
 
 .namfund-root {
-  /* Soft pastel palette — peach cream, pale yellow-green, mint, powder blue */
-  --nf-ink: #FBF7EC;          /* page background — warm cream */
-  --nf-deep: #F4ECD9;         /* warm sand surface */
-  --nf-teal: #E5EBC4;         /* pale yellow-green surface */
-  --nf-slate: #7B96A8;        /* powder-blue mid */
-  --nf-mint: #7FBFA3;         /* primary accent (deeper mint for contrast) */
-  --nf-mint-strong: #5DA886;  /* hover */
-  --nf-silver: #2A3B4A;       /* legacy: re-used as deep ink for text-strong */
-  --nf-paper: #1F2933;        /* primary text — deep navy ink on cream */
+  /* Yellow + blue palette — buttery yellow, misty blue-grey, denim blue */
+  --nf-ink: #FBF8EC;          /* page background — warm cream with yellow tint */
+  --nf-deep: #F8ECB8;         /* warm pale yellow surface */
+  --nf-teal: #DCE4EA;         /* misty blue-grey light surface */
+  --nf-slate: #6B8198;        /* mid blue-grey */
+  --nf-mint: #5A88AB;         /* primary accent (denim blue for buttons/links) */
+  --nf-mint-strong: #3F6B8C;  /* hover */
+  --nf-silver: #2A3B4A;       /* deep ink for text-strong */
+  --nf-paper: #1F2933;        /* primary text — deep navy ink */
   --nf-line: rgba(31, 41, 51, 0.10);
   --nf-line-strong: rgba(31, 41, 51, 0.18);
 
-  --nf-accent: #7FBFA3;
-  --nf-accent-deep: #4F8E76;
+  --nf-accent: #5A88AB;
+  --nf-accent-deep: #2F5575;
 
-  --nf-peach: #FAD8A8;        /* peachy cream from palette */
-  --nf-yellow: #E5EBC4;       /* pale yellow-green */
-  --nf-mint-pale: #C8E5D6;    /* soft mint from palette */
-  --nf-blue: #BDD8E5;         /* powder blue from palette */
+  --nf-peach: #F4D77A;        /* buttery yellow from palette */
+  --nf-yellow: #F4D77A;       /* buttery yellow */
+  --nf-mint-pale: #DCE4EA;    /* misty blue-grey pale */
+  --nf-blue: #A6B6C0;         /* misty blue-grey from palette */
 
   font-family: 'Inter', system-ui, sans-serif;
   color: var(--nf-paper);
@@ -45,11 +45,11 @@
 }
 
 .namfund-root .nf-card {
-  background: linear-gradient(180deg, rgba(255,255,255,0.85) 0%, rgba(255,250,240,0.7) 100%);
+  background: linear-gradient(180deg, rgba(255,255,255,0.85) 0%, rgba(252,247,232,0.7) 100%);
   border: 1px solid var(--nf-line);
   border-radius: 14px;
   backdrop-filter: blur(6px);
-  box-shadow: 0 1px 2px rgba(120,100,60,0.04), 0 8px 24px rgba(120,100,60,0.05);
+  box-shadow: 0 1px 2px rgba(60,80,110,0.05), 0 8px 24px rgba(60,80,110,0.06);
 }
 
 .namfund-root .nf-divider { height: 1px; background: var(--nf-line); width: 100%; }
@@ -61,7 +61,7 @@
   display: inline-flex; align-items: center; gap: 6px;
   font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
   padding: 6px 10px; border-radius: 999px;
-  background: rgba(127,191,163,0.18); color: var(--nf-accent-deep); border: 1px solid rgba(127,191,163,0.30);
+  background: rgba(90,136,171,0.14); color: var(--nf-accent-deep); border: 1px solid rgba(90,136,171,0.28);
 }
 
 .namfund-root .nf-btn {
@@ -83,4 +83,4 @@
   font-family: inherit;
 }
 .namfund-root input::placeholder, .namfund-root textarea::placeholder { color: rgba(31,41,51,0.45); }
-.namfund-root input:focus, .namfund-root textarea:focus, .namfund-root select:focus { outline: none; border-color: var(--nf-mint); box-shadow: 0 0 0 3px rgba(127,191,163,0.18); }
+.namfund-root input:focus, .namfund-root textarea:focus, .namfund-root select:focus { outline: none; border-color: var(--nf-mint); box-shadow: 0 0 0 3px rgba(90,136,171,0.20); }

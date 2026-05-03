@@ -197,14 +197,14 @@ export function Browse() {
                     className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
                     style={{ backgroundImage: `url(${campaign.image})` }}
                   />
-                  <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(251,247,236,0.4) 0%, transparent 40%)" }} />
+                  <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(251,248,236,0.4) 0%, transparent 40%)" }} />
                   <div className="absolute top-4 left-4 flex gap-2">
                     {campaign.urgent && (
                       <span className="nf-chip" style={{ background: "rgba(220,38,38,0.2)", color: "#9b2c2c", borderColor: "rgba(220,38,38,0.3)" }}>
                         Urgent
                       </span>
                     )}
-                    <span className="nf-chip" style={{ background: "rgba(251,247,236,0.6)", color: "var(--nf-paper)", borderColor: "var(--nf-line-strong)", backdropFilter: "blur(4px)" }}>
+                    <span className="nf-chip" style={{ background: "rgba(251,248,236,0.6)", color: "var(--nf-paper)", borderColor: "var(--nf-line-strong)", backdropFilter: "blur(4px)" }}>
                       {campaign.category}
                     </span>
                   </div>

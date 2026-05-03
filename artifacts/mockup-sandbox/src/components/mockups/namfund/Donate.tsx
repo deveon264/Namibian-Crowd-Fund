@@ -54,7 +54,7 @@ export function Donate() {
               </h1>
               
               {/* Campaign Summary */}
-              <div className="nf-card p-4 flex gap-5 items-center mb-8" style={{ background: "rgba(200,229,214,0.3)" }}>
+              <div className="nf-card p-4 flex gap-5 items-center mb-8" style={{ background: "rgba(220,228,234,0.3)" }}>
                 <img 
                   src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=800&auto=format&fit=crop" 
                   alt="Students in classroom" 
@@ -81,7 +81,7 @@ export function Donate() {
                     key={val}
                     onClick={() => handleAmountClick(val)}
                     style={{
-                      background: amount === val && !customAmount ? "rgba(127,191,163,0.1)" : "rgba(229,235,196,0.5)",
+                      background: amount === val && !customAmount ? "rgba(90,136,171,0.1)" : "rgba(248,236,184,0.5)",
                       border: amount === val && !customAmount ? "1.5px solid var(--nf-mint)" : "1px solid var(--nf-line)",
                       borderRadius: 10,
                       padding: "16px 0",
@@ -121,7 +121,7 @@ export function Donate() {
               <p style={{ fontSize: 14, color: "rgba(31,41,51,0.7)", marginBottom: 20, lineHeight: 1.5 }}>
                 NamFund has a 0% platform fee. We rely on the generosity of donors like you to operate our service safely and securely for Namibians.
               </p>
-              <div className="flex bg-opacity-50 p-1 rounded-xl mb-4" style={{ background: "rgba(251,247,236,0.6)", border: "1px solid var(--nf-line)" }}>
+              <div className="flex bg-opacity-50 p-1 rounded-xl mb-4" style={{ background: "rgba(251,248,236,0.6)", border: "1px solid var(--nf-line)" }}>
                 {tips.map((pct) => (
                   <button
                     key={pct}
@@ -170,7 +170,7 @@ export function Donate() {
                 <textarea placeholder="Write a message of encouragement..." rows={3}></textarea>
               </div>
 
-              <label className="flex items-center gap-3 cursor-pointer p-4 rounded-xl" style={{ background: "rgba(229,235,196,0.4)", border: "1px solid var(--nf-line)" }}>
+              <label className="flex items-center gap-3 cursor-pointer p-4 rounded-xl" style={{ background: "rgba(248,236,184,0.4)", border: "1px solid var(--nf-line)" }}>
                 <div 
                   className="flex items-center justify-center" 
                   style={{ 
@@ -207,7 +207,7 @@ export function Donate() {
                     className="rounded-xl overflow-hidden"
                     style={{ 
                       border: paymentMethod === method.id ? "1.5px solid var(--nf-mint)" : "1px solid var(--nf-line)",
-                      background: paymentMethod === method.id ? "rgba(200,229,214,0.3)" : "rgba(251,247,236,0.6)",
+                      background: paymentMethod === method.id ? "rgba(220,228,234,0.3)" : "rgba(251,248,236,0.6)",
                       transition: "all 0.2s ease"
                     }}
                   >

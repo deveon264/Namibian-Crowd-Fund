@@ -26,7 +26,7 @@ export function Dashboard() {
           <div className="nf-card" style={{ padding: 24 }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 16 }}>
               <div style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", fontWeight: 500 }}>Total raised</div>
-              <div style={{ background: "rgba(127,191,163,0.15)", color: "var(--nf-mint)", padding: "4px 8px", borderRadius: 6, fontSize: 12, fontWeight: 600, display: "flex", alignItems: "center", gap: 4 }}>
+              <div style={{ background: "rgba(90,136,171,0.15)", color: "var(--nf-mint)", padding: "4px 8px", borderRadius: 6, fontSize: 12, fontWeight: 600, display: "flex", alignItems: "center", gap: 4 }}>
                 <TrendingUp size={14} /> +12%
               </div>
             </div>
@@ -110,7 +110,7 @@ export function Dashboard() {
                         </div>
                         <div style={{ width: 110, textAlign: "right" }}>
                           <span className="nf-chip" style={{ 
-                            background: camp.status === "Goal reached" ? "rgba(127,191,163,0.12)" : "rgba(31,41,51,0.06)",
+                            background: camp.status === "Goal reached" ? "rgba(90,136,171,0.12)" : "rgba(31,41,51,0.06)",
                             color: camp.status === "Goal reached" ? "var(--nf-mint)" : "var(--nf-silver)",
                             borderColor: "transparent"
                           }}>
@@ -215,7 +215,7 @@ export function Dashboard() {
               </div>
 
               <div style={{ padding: "16px 24px", borderBottom: "1px solid var(--nf-line)", display: "flex", gap: 16 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(90,136,171,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                   <CheckCircle2 size={16} color="var(--nf-mint)" />
                 </div>
                 <div style={{ flex: 1 }}>
@@ -228,7 +228,7 @@ export function Dashboard() {
               </div>
 
               <div style={{ padding: "16px 24px", display: "flex", gap: 16 }}>
-                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(127,191,163,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <div style={{ width: 36, height: 36, borderRadius: "50%", background: "rgba(90,136,171,0.1)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                   <CheckCircle2 size={16} color="var(--nf-mint)" />
                 </div>
                 <div style={{ flex: 1 }}>
@@ -246,14 +246,14 @@ export function Dashboard() {
             </div>
 
             {/* Action Items */}
-            <div className="nf-card" style={{ padding: 24, background: "linear-gradient(180deg, rgba(200,229,214,0.8) 0%, rgba(229,235,196,0.8) 100%)" }}>
+            <div className="nf-card" style={{ padding: 24, background: "linear-gradient(180deg, rgba(220,228,234,0.8) 0%, rgba(248,236,184,0.8) 100%)" }}>
               <div className="flex items-center gap-2 mb-4">
                 <AlertCircle size={18} color="var(--nf-mint)" />
                 <h3 style={{ fontSize: 16, fontWeight: 600, color: "var(--nf-paper)" }}>Action items</h3>
               </div>
               
               <div className="flex flex-col gap-3">
-                <div className="flex items-start gap-3" style={{ background: "rgba(251,247,236,0.4)", padding: 12, borderRadius: 8 }}>
+                <div className="flex items-start gap-3" style={{ background: "rgba(251,248,236,0.4)", padding: 12, borderRadius: 8 }}>
                   <div style={{ width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--nf-line-strong)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }} />
                   <div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 2 }}>Verify your identity</div>
@@ -262,7 +262,7 @@ export function Dashboard() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3" style={{ background: "rgba(251,247,236,0.4)", padding: 12, borderRadius: 8 }}>
+                <div className="flex items-start gap-3" style={{ background: "rgba(251,248,236,0.4)", padding: 12, borderRadius: 8 }}>
                   <div style={{ width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--nf-mint)", background: "var(--nf-mint)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }}>
                     <Check size={12} color="var(--nf-ink)" strokeWidth={3} />
                   </div>
@@ -271,7 +271,7 @@ export function Dashboard() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3" style={{ background: "rgba(251,247,236,0.4)", padding: 12, borderRadius: 8 }}>
+                <div className="flex items-start gap-3" style={{ background: "rgba(251,248,236,0.4)", padding: 12, borderRadius: 8 }}>
                   <div style={{ width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--nf-line-strong)", display: "flex", alignItems: "center", justifyContent: "center", marginTop: 2 }} />
                   <div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: "var(--nf-paper)", marginBottom: 2 }}>Respond to 2 messages</div>
