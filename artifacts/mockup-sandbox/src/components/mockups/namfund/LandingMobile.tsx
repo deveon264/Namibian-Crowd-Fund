@@ -355,7 +355,7 @@ export function LandingMobile() {
               color: "var(--nf-paper)",
             }}
           >
-            How NamFund works
+            How Pamwe works
           </h2>
           <p
             style={{
@@ -501,7 +501,7 @@ export function LandingMobile() {
                 lineHeight: 1.5,
               }}
             >
-              Whether you need help or want to help others, NamFund is here.
+              Whether you need help or want to help others, Pamwe is here.
             </p>
             <button
               className="nf-btn nf-btn-primary"

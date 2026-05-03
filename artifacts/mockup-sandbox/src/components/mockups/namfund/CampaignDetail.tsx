@@ -234,7 +234,7 @@ export function CampaignDetail() {
                   </li>
                   <li className="flex gap-2">
                     <CheckCircle2 size={14} style={{ color: "var(--nf-mint)", marginTop: 2, flexShrink: 0 }} />
-                    <span>Protected by NamFund Guarantee.</span>
+                    <span>Protected by Pamwe Guarantee.</span>
                   </li>
                 </ul>
               </div>

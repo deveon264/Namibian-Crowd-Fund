@@ -1,5 +1,5 @@
 import { Menu, Search } from "lucide-react";
-import { NamFundLogo } from "./Brand";
+import { PamweLogo } from "./Brand";
 
 export function MobileHeader() {
   return (
@@ -17,7 +17,7 @@ export function MobileHeader() {
         className="flex items-center justify-between"
         style={{ padding: "12px 16px" }}
       >
-        <NamFundLogo size={24} />
+        <PamweLogo size={24} />
         <div className="flex items-center gap-2">
           <button
             aria-label="Search"
@@ -66,7 +66,7 @@ export function MobileFooter() {
         marginTop: 48,
       }}
     >
-      <NamFundLogo size={22} />
+      <PamweLogo size={22} />
       <p
         style={{
           fontSize: 12,
@@ -103,7 +103,7 @@ export function MobileFooter() {
           marginTop: 14,
         }}
       >
-        © 2026 NamFund (Pty) Ltd.
+        © 2026 Pamwe (Pty) Ltd.
       </div>
     </footer>
   );

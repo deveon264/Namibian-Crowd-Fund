@@ -142,7 +142,7 @@ export function LandingShowcase() {
                     maxWidth: 520,
                   }}
                 >
-                  From medical bills in Oshakati to school fees in Windhoek — NamFund is the
+                  From medical bills in Oshakati to school fees in Windhoek — Pamwe is the
                   homegrown way to gather your community around the things that matter, with
                   e-Wallet, BlueWallet, EFT and Card.
                 </p>
@@ -183,7 +183,7 @@ export function LandingShowcase() {
                   </div>
                   <div style={{ fontSize: 13, color: "rgba(31,41,51,0.7)", lineHeight: 1.5 }}>
                     <strong style={{ color: "var(--nf-paper)" }}>8,500+ Namibians</strong> are
-                    already giving and raising on NamFund this month.
+                    already giving and raising on Pamwe this month.
                   </div>
                 </div>
               </div>
@@ -612,7 +612,7 @@ export function LandingShowcase() {
                   fontWeight: 500,
                 }}
               >
-                When our house in Rundu burned down, we lost everything. Through NamFund our
+                When our house in Rundu burned down, we lost everything. Through Pamwe our
                 community came together and raised enough for us to rebuild — in just two weeks.
               </p>
               <div className="flex items-center gap-4" style={{ marginBottom: 32 }}>
@@ -668,7 +668,7 @@ export function LandingShowcase() {
         >
           <div style={{ maxWidth: 1240, margin: "0 auto" }}>
             <div style={{ textAlign: "center", maxWidth: 620, margin: "0 auto 64px" }}>
-              <div className="nf-chip" style={{ marginBottom: 16 }}>How NamFund works</div>
+              <div className="nf-chip" style={{ marginBottom: 16 }}>How Pamwe works</div>
               <h2
                 className="nf-display"
                 style={{ fontSize: 44, marginBottom: 14, letterSpacing: "-0.025em" }}

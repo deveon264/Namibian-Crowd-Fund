@@ -238,7 +238,7 @@ export function LandingQuiet() {
                     marginBottom: 40,
                   }}
                 >
-                  NamFund is built for the way money moves here. Your campaign accepts
+                  Pamwe is built for the way money moves here. Your campaign accepts
                   e-Wallet, BlueWallet, EFT and card. The funds land in a local bank, in
                   working hours, with one transparent fee. Nothing routes overseas; nothing
                   shouts.
@@ -356,7 +356,7 @@ export function LandingQuiet() {
               style={{ gap: 56, marginBottom: 56, alignItems: "flex-end" }}
             >
               <div className="col-span-7" style={{ gridColumn: "span 7" }}>
-                <Eyebrow>Currently on NamFund</Eyebrow>
+                <Eyebrow>Currently on Pamwe</Eyebrow>
                 <h2
                   className="nf-display"
                   style={{
@@ -562,7 +562,7 @@ export function LandingQuiet() {
         <section style={{ padding: "0 32px 160px" }}>
           <div style={{ maxWidth: 1080, margin: "0 auto" }}>
             <div style={{ marginBottom: 64 }}>
-              <Eyebrow>How NamFund works</Eyebrow>
+              <Eyebrow>How Pamwe works</Eyebrow>
               <h2
                 className="nf-display"
                 style={{

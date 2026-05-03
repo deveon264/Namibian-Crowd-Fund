@@ -1,5 +1,5 @@
 import { Search, Bell, ChevronDown } from "lucide-react";
-import { NamFundLogo } from "./Brand";
+import { PamweLogo } from "./Brand";
 
 const NAV = ["Discover", "Categories", "How it works", "About"];
 
@@ -17,7 +17,7 @@ export function SiteHeader({ active }: { active?: string }) {
     >
       <div className="flex items-center justify-between" style={{ maxWidth: 1200, margin: "0 auto", padding: "16px 32px" }}>
         <div className="flex items-center gap-10">
-          <NamFundLogo />
+          <PamweLogo />
           <nav className="flex items-center gap-7">
             {NAV.map((item) => (
               <a
@@ -71,7 +71,7 @@ export function AppHeader({ active }: { active?: string }) {
     >
       <div className="flex items-center justify-between" style={{ maxWidth: 1200, margin: "0 auto", padding: "16px 32px" }}>
         <div className="flex items-center gap-10">
-          <NamFundLogo size={26} />
+          <PamweLogo size={26} />
           <nav className="flex items-center gap-6">
             {items.map((item) => (
               <a
@@ -122,7 +122,7 @@ export function SiteFooter() {
       <div style={{ maxWidth: 1200, margin: "0 auto" }}>
         <div className="grid grid-cols-4 gap-10" style={{ paddingBottom: 32, borderBottom: "1px solid var(--nf-line)" }}>
           <div style={{ gridColumn: "span 1" }}>
-            <NamFundLogo />
+            <PamweLogo />
             <p style={{ fontSize: 12, color: "rgba(31,41,51,0.6)", marginTop: 14, lineHeight: 1.6 }}>
               Crowdfunding made for Namibia. Raise for what matters — from Windhoek to Walvis Bay.
             </p>
@@ -145,7 +145,7 @@ export function SiteFooter() {
           ))}
         </div>
         <div className="flex items-center justify-between" style={{ paddingTop: 24 }}>
-          <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>© 2026 NamFund (Pty) Ltd. Windhoek, Namibia.</span>
+          <span style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>© 2026 Pamwe (Pty) Ltd. Windhoek, Namibia.</span>
           <div className="flex items-center gap-5" style={{ fontSize: 12, color: "rgba(31,41,51,0.5)" }}>
             <a href="#" style={{ color: "inherit", textDecoration: "none" }}>Privacy</a>
             <a href="#" style={{ color: "inherit", textDecoration: "none" }}>Terms</a>

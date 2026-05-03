@@ -192,7 +192,7 @@ export function LandingWarm() {
                     maxWidth: 540,
                   }}
                 >
-                  NamFund is the warm, friendly way to raise money for the people and places you
+                  Pamwe is the warm, friendly way to raise money for the people and places you
                   love — from Tsumeb to Lüderitz. Pay with e-Wallet, BlueWallet, EFT or Card. Land
                   the funds in any Namibian bank.
                 </p>

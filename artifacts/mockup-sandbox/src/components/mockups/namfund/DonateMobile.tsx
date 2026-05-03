@@ -195,7 +195,7 @@ export function DonateMobile() {
               className="nf-display"
               style={{ fontSize: 17, color: "var(--nf-paper)" }}
             >
-              2. Tip NamFund
+              2. Tip Pamwe
             </h2>
             <div
               className="flex items-center gap-1"
@@ -212,7 +212,7 @@ export function DonateMobile() {
               lineHeight: 1.5,
             }}
           >
-            NamFund has a 0% platform fee. Tips help us operate safely.
+            Pamwe has a 0% platform fee. Tips help us operate safely.
           </p>
           <div
             className="flex"

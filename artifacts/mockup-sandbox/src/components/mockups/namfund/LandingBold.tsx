@@ -209,7 +209,7 @@ export function LandingBold() {
                     color: PALETTE.paper,
                   }}
                 >
-                  NAMFUND<span style={{ color: PALETTE.accent }}>/</span>
+                  PAMWE<span style={{ color: PALETTE.accent }}>/</span>
                 </span>
               </div>
               <nav className="flex items-center" style={{ gap: 28 }}>
@@ -352,7 +352,7 @@ export function LandingBold() {
                     maxWidth: 420,
                   }}
                 >
-                  NamFund is the Namibian crowdfunding platform built for the way money actually moves here.
+                  Pamwe is the Namibian crowdfunding platform built for the way money actually moves here.
                   Pages live in minutes. Funds land at <strong style={{ color: PALETTE.paper }}>FNB, Standard, Bank Windhoek, Nedbank</strong> by close of business.
                 </p>
                 <div className="flex items-center" style={{ gap: 12, marginBottom: 24 }}>
@@ -912,7 +912,7 @@ export function LandingBold() {
           <div style={{ maxWidth: 1320, margin: "0 auto" }}>
             <div style={{ display: "grid", gridTemplateColumns: "1.1fr 1fr", gap: 48, marginBottom: 56 }}>
               <div>
-                <Eyebrow>How NamFund Works</Eyebrow>
+                <Eyebrow>How Pamwe Works</Eyebrow>
                 <h2
                   className="nf-display"
                   style={{
@@ -1130,7 +1130,7 @@ export function LandingBold() {
                 marginBottom: 48,
               }}
             >
-              NAMFUND<span style={{ color: PALETTE.accent }}>/</span>
+              PAMWE<span style={{ color: PALETTE.accent }}>/</span>
             </div>
             <div
               style={{
@@ -1185,7 +1185,7 @@ export function LandingBold() {
               }}
             >
               <span className="nf-mono" style={{ fontSize: 11, color: PALETTE.mutedSoft, letterSpacing: "0.14em", textTransform: "uppercase" }}>
-                © 2026 NamFund (Pty) Ltd · Windhoek, Namibia
+                © 2026 Pamwe (Pty) Ltd · Windhoek, Namibia
               </span>
               <div className="flex items-center" style={{ gap: 24 }}>
                 {["Privacy", "Terms", "POPIA"].map((l) => (

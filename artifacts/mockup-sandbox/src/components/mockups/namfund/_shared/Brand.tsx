@@ -1,4 +1,4 @@
-export function NamFundLogo({ size = 28 }: { size?: number }) {
+export function PamweLogo({ size = 28 }: { size?: number }) {
   return (
     <div className="flex items-center gap-2.5" style={{ color: "var(--nf-paper)" }}>
       <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden>
@@ -18,7 +18,7 @@ export function NamFundLogo({ size = 28 }: { size?: number }) {
         />
       </svg>
       <span className="nf-display" style={{ fontSize: size * 0.7, fontWeight: 700, letterSpacing: "-0.02em" }}>
-        NamFund
+        Pamwe
       </span>
     </div>
   );

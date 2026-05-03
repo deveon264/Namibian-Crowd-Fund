@@ -208,7 +208,7 @@ export function Landing() {
         {/* How it Works */}
         <section style={{ padding: "80px 32px", background: "var(--nf-deep)" }}>
           <div style={{ maxWidth: 1200, margin: "0 auto", textAlign: "center" }}>
-            <h2 className="nf-display" style={{ fontSize: 36, marginBottom: 12 }}>How NamFund Works</h2>
+            <h2 className="nf-display" style={{ fontSize: 36, marginBottom: 12 }}>How Pamwe Works</h2>
             <p style={{ fontSize: 16, color: "rgba(31,41,51,0.7)", marginBottom: 64 }}>Simple, transparent, and built for our local context.</p>
 
             <div className="grid grid-cols-3 gap-12 text-left">
@@ -278,7 +278,7 @@ export function Landing() {
               <div className="nf-card" style={{ padding: 40 }}>
                 <div style={{ fontSize: 24, color: "var(--nf-mint)", fontFamily: "Georgia, serif", opacity: 0.5, marginBottom: 16 }}>"</div>
                 <p style={{ fontSize: 18, lineHeight: 1.6, marginBottom: 32 }}>
-                  When our house in Rundu burned down, we lost everything. Through NamFund, our community came together and raised enough for us to rebuild in just two weeks. The platform was easy to use and withdrawing the money was straightforward.
+                  When our house in Rundu burned down, we lost everything. Through Pamwe, our community came together and raised enough for us to rebuild in just two weeks. The platform was easy to use and withdrawing the money was straightforward.
                 </p>
                 <div className="flex items-center gap-4">
                   <div style={{ width: 48, height: 48, borderRadius: "50%", background: "var(--nf-teal)" }}>
@@ -314,7 +314,7 @@ export function Landing() {
           <div className="nf-card" style={{ maxWidth: 800, margin: "0 auto", padding: "64px 40px", background: "linear-gradient(180deg, var(--nf-teal) 0%, var(--nf-deep) 100%)" }}>
             <h2 className="nf-display" style={{ fontSize: 48, marginBottom: 16 }}>Ready to make a difference?</h2>
             <p style={{ fontSize: 18, color: "rgba(31,41,51,0.8)", marginBottom: 40, maxWidth: 500, margin: "0 auto 40px" }}>
-              Whether you need help or want to help others, NamFund is here for you. Start your journey today.
+              Whether you need help or want to help others, Pamwe is here for you. Start your journey today.
             </p>
             <div className="flex items-center justify-center gap-4">
               <button className="nf-btn nf-btn-primary" style={{ padding: "16px 32px", fontSize: 16 }}>

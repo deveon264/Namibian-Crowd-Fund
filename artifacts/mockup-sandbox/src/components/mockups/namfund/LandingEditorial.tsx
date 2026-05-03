@@ -65,7 +65,7 @@ const STEPS = [
 
 const LETTERS = [
   {
-    body: "When our house in Rundu burned down we lost everything. Through NamFund our community came together and raised enough for us to rebuild — in two weeks. The withdrawal was straight into Bank Windhoek, no questions, no fuss.",
+    body: "When our house in Rundu burned down we lost everything. Through Pamwe our community came together and raised enough for us to rebuild — in two weeks. The withdrawal was straight into Bank Windhoek, no questions, no fuss.",
     name: "Hilma Nangolo",
     role: "Campaign Organiser",
     place: "Rundu",
@@ -500,7 +500,7 @@ export function LandingEditorial() {
           <div style={{ maxWidth: 1200, margin: "0 auto" }}>
             <div className="grid grid-cols-12 gap-10" style={{ marginBottom: 48 }}>
               <div className="col-span-5" style={{ gridColumn: "span 5" }}>
-                <Rule label="How NamFund Works" />
+                <Rule label="How Pamwe Works" />
                 <h2 className="nf-display" style={{ fontSize: 44, lineHeight: 1.05, letterSpacing: "-0.025em", margin: 0 }}>
                   Three steps. No middlemen across the ocean.
                 </h2>
@@ -563,7 +563,7 @@ export function LandingEditorial() {
                   }}
                 >
                   <div className="nf-mono" style={{ fontSize: 11, letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--nf-mint)", fontWeight: 700, marginBottom: 18 }}>
-                    Dear NamFund —
+                    Dear Pamwe —
                   </div>
                   <p
                     className="nf-display"

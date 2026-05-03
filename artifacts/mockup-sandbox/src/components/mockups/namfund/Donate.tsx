@@ -113,13 +113,13 @@ export function Donate() {
             {/* Section 2: Tip */}
             <section>
               <div className="flex items-center justify-between mb-4">
-                <h2 className="nf-display" style={{ fontSize: 22, color: "var(--nf-paper)" }}>2. Add a tip to NamFund</h2>
+                <h2 className="nf-display" style={{ fontSize: 22, color: "var(--nf-paper)" }}>2. Add a tip to Pamwe</h2>
                 <div className="flex items-center gap-1 text-xs" style={{ color: "rgba(31,41,51,0.5)" }}>
                   <Info size={14} /> Optional
                 </div>
               </div>
               <p style={{ fontSize: 14, color: "rgba(31,41,51,0.7)", marginBottom: 20, lineHeight: 1.5 }}>
-                NamFund has a 0% platform fee. We rely on the generosity of donors like you to operate our service safely and securely for Namibians.
+                Pamwe has a 0% platform fee. We rely on the generosity of donors like you to operate our service safely and securely for Namibians.
               </p>
               <div className="flex bg-opacity-50 p-1 rounded-xl mb-4" style={{ background: "rgba(251,248,236,0.6)", border: "1px solid var(--nf-line)" }}>
                 {tips.map((pct) => (
@@ -265,7 +265,7 @@ export function Donate() {
                 </div>
                 
                 <div className="flex justify-between items-center mb-4">
-                  <span style={{ fontSize: 15, color: "rgba(31,41,51,0.8)" }}>NamFund tip ({tipPct}%)</span>
+                  <span style={{ fontSize: 15, color: "rgba(31,41,51,0.8)" }}>Pamwe tip ({tipPct}%)</span>
                   <span style={{ fontSize: 16, fontWeight: 600, color: "var(--nf-paper)" }}>N$ {tipAmount.toFixed(2)}</span>
                 </div>
               </div>
@@ -295,7 +295,7 @@ export function Donate() {
             </div>
             
             <div className="mt-8 p-5 rounded-xl text-sm" style={{ background: "rgba(31,41,51,0.03)", color: "rgba(31,41,51,0.6)", lineHeight: 1.6 }}>
-              <strong style={{ color: "rgba(31,41,51,0.8)", display: "block", marginBottom: 8 }}>NamFund Guarantee</strong>
+              <strong style={{ color: "rgba(31,41,51,0.8)", display: "block", marginBottom: 8 }}>Pamwe Guarantee</strong>
               In the rare event that something isn't right, we will work with you to understand what happened and offer a full refund if there has been misuse.
             </div>
           </div>
